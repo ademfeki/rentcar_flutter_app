@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "cover_url": "https://i5.walmartimages.com/seo/Le-Petit-Prince-French-Edition-Pre-Owned-Hardcover-0152164154-9780152164157-Antoine-de-Saint-Exupry_0028025a-d2fd-4a9b-8054-fdd89799de36.b41821fd7ee7d75ac4e0f3e298445792.jpeg"
+  },
+  {
+    "title": "Candide",
+    "author": "Voltaire",
+    "cover_url": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1345060082i/19380.jpg"
+  },
+  {
+    "title": "Les Misérables (extrait)",
+    "author": "Victor Hugo",
+    "cover_url": "https://cdn.kobo.com/book-images/9cd6ff8c-ae73-4c8b-b161-326c1887d48c/353/569/90/False/les-miserables-291.jpg"
+  },
+  {
+    "title": "Madame Bovary",
+    "author": "Gustave Flaubert",
+    "cover_url": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741368185i/2175.jpg"
+  },
+  {
+    "title": "L'Étranger",
+    "author": "Albert Camus",
+    "cover_url": "https://m.media-amazon.com/images/I/91g-tUclDbL._AC_UF894,1000_QL80_.jpg"
+  },
+  {
+    "title": "La Peste",
+    "author": "Albert Camus",
+    "cover_url": "https://archive.org/download/bwb_KP-101-720/page/cover_w180_h360.jpg"
+  },
+  {
+    "title": "Le Rouge et le Noir",
+    "author": "Stendhal",
+    "cover_url": "https://images.epagine.fr/745/9782081489745_1_75.jpg"
+  }
+]
